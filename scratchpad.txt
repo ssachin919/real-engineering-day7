@@ -1,0 +1,27 @@
+# Beginner Panic Situations
+
+- I changed the wrong file.
+- I deleted a file by mistake.
+- I staged the wrong file.
+- I do not know what changed.
+- I do not know where I am in history.
+- My local repo is behind GitHub
+
+# Good Developer follow this sequence:
+- First, pull latest code
+- Then make changes
+- Then check status
+- Then check diff
+- Then stage files
+- Then commit
+- Then push
+
+# Task for today:
+- Clone your own GitHub repository
+- Make one correct change.
+- Make one intentional mistake
+- Run git diff.
+- Restore the mistake using git restore.
+- Then make a clean change and commit it.
+    git commit -m "Practice Git survival commands"
+- After that, push it to GitHub
